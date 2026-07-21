@@ -1,1 +1,1 @@
-# learning-cybersecurity
+Learning CyberSecurity for fun
